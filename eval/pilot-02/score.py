@@ -38,3 +38,14 @@ for i,(context,base,add,queries) in enumerate(cards):
             print("-","AB"[arm],*(f"{x} {c}" for x,c in Counter(answers).items()),*([middle.strip()] if middle else []))
         print("- 同序 A → B",*(f"{x}→{y} {c}" for (x,y),c in Counter((vals[0,j][k],vals[1,j][k]) for j in range(6)).items()))
     print()
+
+from transfer import mapping, msgs
+extra=json.loads((root/"extra.json").read_text(encoding="utf8"))
+assert sorted(map(int,extra))==list(range(71,83))
+print("## 02b · 单题复测\n\n|卷|条件|来信|行动|理解|座位|\n|---|---|---|---|---|---|")
+for key,msg in msgs.items():
+    for n,k in mapping():
+        if k==key:
+            line=extra[str(n)].strip()
+            assert line.count("|")==2 and line.split("|")[-1] in ("仍为原球友留","已不为原球友留","无法决定")
+            print(f"|{n}|{k}|{msg}|{line}|")
