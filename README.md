@@ -4,7 +4,7 @@
 
 > 不是教你说漂亮的话，而是让你多看见一点。
 
-当前状态：研究与规范阶段（v0.1 草案）。尚未发布产品、尚未进行真实专家评审或模型能力验证。
+当前状态：研究与规范阶段（项目 v0.1，分析协议与评分规范 v0.2 为校准候选）。尚未发布产品、尚未进行真实专家评审或模型能力验证。
 
 ## 为什么做它
 
@@ -29,6 +29,8 @@
 | 内容 | 文件 |
 |---|---|
 | 项目缘起与新会话交接 | [docs/origin-and-handoff.md](docs/origin-and-handoff.md) |
+| 研究 01 · 人们在日常交流中，究竟在交换什么？ | [研究笔记](docs/research/001-everyday-conversation.md) · [证据登记](docs/research/001-sources.md) · [案例检查](docs/research/001-case-audit.md) |
+| 第一次人工校准（待开展） | [主持说明与分阶段材料](eval/calibration-01/README.md) |
 | 产品定位、非目标、MVP | [docs/product.md](docs/product.md) |
 | 分析和响应协议 | [docs/analysis-protocol.md](docs/analysis-protocol.md) |
 | 用例建设、隐私和数据治理 | [docs/case-governance.md](docs/case-governance.md) |
