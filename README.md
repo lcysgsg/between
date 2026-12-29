@@ -37,6 +37,7 @@
 | 阶段路线和开放任务 | [docs/roadmap.md](docs/roadmap.md) |
 | 初始模型指令 | [prompts/coach-v0.1.md](prompts/coach-v0.1.md) |
 | 用例格式、样例与验证 | [cases/README.md](cases/README.md) |
+| 研究 06 · 有限信息下，怎样评价沟通与助手的价值？ | [研究正文](docs/research/006-quality.md) · [证据与局限](docs/research/006-sources.md) · [分阶段试评](eval/quality-06/README.md) |
 | 参与指南 | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ## 质量原则
