@@ -12,3 +12,6 @@ uploads/
 *.log
 eval/runs/
 cases/private/
+
+# Never commit exported pilot feedback
+between-feedback*.json
