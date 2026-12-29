@@ -55,7 +55,11 @@
 
 新会话请先阅读 [项目缘起与建设交接](docs/origin-and-handoff.md) 和 [仓库协作说明](AGENTS.md)，再查看最新 Issues。
 
-## 快速检查初始用例
+## 研究 02 · 倾诉与回应选择
+
+从[倾诉者希望得到什么](docs/research/002-support.md)开始，或直接查看[多种建议如何呈现](docs/research/002-options.md)、[来源与限制](docs/research/002-sources.md)和[试评方案](eval/support-choices.md)。本轮增加 8 条多轮合成开发草案。展示方式、推荐优先级与案例判据均待人审。
+
+## 快速检查开发用例
 
 ```bash
 python3 scripts/validate_cases.py
