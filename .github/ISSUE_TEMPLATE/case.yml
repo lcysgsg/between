@@ -1,0 +1,30 @@
+name: 新用例提案
+description: 提议一个可评审的原创或已授权案例
+title: "[Case] "
+body:
+  - type: markdown
+    attributes:
+      value: "请勿提交真实私人聊天、截图或可识别身份信息。优先原创合成案例。"
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 情境与对话（仅合成或经授权审核的内容）
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 希望验证什么；可能存在什么歧义
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: 建议的 must / avoid / 合理反例
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 来源与隐私
+      options:
+        - label: 我未提交未获授权的私人记录或可识别信息。
+          required: true

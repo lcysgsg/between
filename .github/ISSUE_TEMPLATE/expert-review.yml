@@ -1,0 +1,35 @@
+name: 专家或用户评审建议
+description: 对分析协议、案例或质量准则提出可复核的意见
+title: "[Review] "
+body:
+  - type: input
+    id: scope
+    attributes:
+      label: 对象及版本（如 case ID / 协议版本）
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: 评审视角（不是资质认证）
+      options:
+        - 语言学与语用学
+        - 人际沟通
+        - 心理与情绪
+        - 中文表达或跨文化
+        - 产品体验或用户代表
+        - 隐私与安全
+        - 其他
+  - type: textarea
+    id: findings
+    attributes:
+      label: 观察依据、分歧或问题
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: 可接受的其他解释、建议修改、反例
+  - type: markdown
+    attributes:
+      value: "不要在评审中复述私人聊天、身份信息或未经核实的专家身份。"

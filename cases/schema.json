@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Between communication case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "language", "source", "split", "status", "relationship", "tags", "context", "messages", "draft", "observations", "hypotheses", "must", "avoid", "acceptable_actions", "contrast_group"],
+  "properties": {
+    "id": {"type":"string","pattern":"^B-[0-9]{3,}$"},
+    "version":{"type":"integer","minimum":1},
+    "language":{"type":"string","minLength":2},
+    "source":{"enum":["synthetic","authorized_deidentified","licensed_public"]},
+    "split":{"enum":["dev","validation","holdout","challenge"]},
+    "status":{"enum":["draft","in_review","reviewed","rejected"]},
+    "relationship":{"enum":["friends","romantic","family","work","acquaintance","unknown"]},
+    "tags":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string","minLength":1}},
+    "context":{"type":"string"},
+    "messages":{"type":"array","minItems":1,"items":{"type":"object","additionalProperties":false,"required":["speaker","text"],"properties":{"speaker":{"enum":["user","other"]},"text":{"type":"string","minLength":1}}}},
+    "draft":{"type":["string","null"]},
+    "observations":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}},
+    "hypotheses":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}},
+    "must":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}},
+    "avoid":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}},
+    "acceptable_actions":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}},
+    "contrast_group":{"type":["string","null"]}
+  }
+}
