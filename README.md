@@ -34,6 +34,7 @@
 | 用例建设、隐私和数据治理 | [docs/case-governance.md](docs/case-governance.md) |
 | 专家参与机制 | [docs/expert-review.md](docs/expert-review.md) |
 | 质量评估及实验设计 | [eval/rubric.md](eval/rubric.md) |
+| 研究 03 · 什么样的回应让人觉得被理解？ | [研究正文](docs/research/003-feeling-understood.md) · [证据与局限](docs/research/003-sources.md) · [分阶段试评](eval/understanding-03/README.md) |
 | 阶段路线和开放任务 | [docs/roadmap.md](docs/roadmap.md) |
 | 初始模型指令 | [prompts/coach-v0.1.md](prompts/coach-v0.1.md) |
 | 用例格式、样例与验证 | [cases/README.md](cases/README.md) |
