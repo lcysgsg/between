@@ -42,6 +42,7 @@
 | 研究 05 · 怎样了解一个人，又不给他定型？ | [研究与反例](docs/research/005-preferences.md) · [试评](eval/preferences-05/README.md) · [AI 试答](eval/preferences-05/pilot.md) |
 | 初始模型指令 | [prompts/coach-v0.1.md](prompts/coach-v0.1.md) |
 | 用例格式、样例与验证 | [cases/README.md](cases/README.md) |
+| 研究 06 · 有限信息下，怎样评价沟通与助手的价值？ | [研究正文](docs/research/006-quality.md) · [证据与局限](docs/research/006-sources.md) · [分阶段试评](eval/quality-06/README.md) |
 | 参与指南 | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ## 质量原则
