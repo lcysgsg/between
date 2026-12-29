@@ -39,6 +39,7 @@
 | 质量评估及实验设计 | [eval/rubric.md](eval/rubric.md) |
 | 研究 03 · 什么样的回应让人觉得被理解？ | [研究正文](docs/research/003-feeling-understood.md) · [证据与局限](docs/research/003-sources.md) · [分阶段试评](eval/understanding-03/README.md) |
 | 阶段路线和开放任务 | [docs/roadmap.md](docs/roadmap.md) |
+| 研究 05 · 怎样了解一个人，又不给他定型？ | [研究与反例](docs/research/005-preferences.md) · [试评](eval/preferences-05/README.md) · [AI 试答](eval/preferences-05/pilot.md) |
 | 初始模型指令 | [prompts/coach-v0.1.md](prompts/coach-v0.1.md) |
 | 用例格式、样例与验证 | [cases/README.md](cases/README.md) |
 | 参与指南 | [CONTRIBUTING.md](CONTRIBUTING.md) |
