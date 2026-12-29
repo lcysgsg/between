@@ -47,7 +47,7 @@ if len(allvotes)==32 and all(len(x)==2 for x in allvotes.values()):
     for k in range(4):
         print(ids[k],Counter(''.join(allvotes[i,k]) for i in range(8)),file=sys.stderr)
     for i,r in enumerate(rows):
-        print('##',r['id'],'\n\n'+task(r)+'\n')
+        print('## '+r['id']+'\n\n'+task(r)+'\n')
         for k,label in enumerate(['通用','短提醒','等长通用','协议']):
             print('-',label,''.join(allvotes[i,k]),answers[k][i][1])
-        print()
+        if i < len(rows)-1: print()
