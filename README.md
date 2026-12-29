@@ -39,6 +39,10 @@
 | 用例格式、样例与验证 | [cases/README.md](cases/README.md) |
 | 参与指南 | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
+## 开发试验
+
+[第一次综合对照的原答、盲评与复算](eval/pilot-01/README.md)仅供方法讨论。全部使用合成题与 AI 评审，尚待真人校准。
+
 ## 质量原则
 
 1. 证据先于推测：不能把可能性写成既定事实。
