@@ -31,6 +31,7 @@
 | 项目缘起与新会话交接 | [docs/origin-and-handoff.md](docs/origin-and-handoff.md) |
 | 产品定位、非目标、MVP | [docs/product.md](docs/product.md) |
 | 分析和响应协议 | [docs/analysis-protocol.md](docs/analysis-protocol.md) |
+| 研究 04 · 一句话能推断到哪里 | [研究与反例](docs/research/004-inference.md) · [试评](eval/inference-04/README.md) · [AI 试答](eval/inference-04/pilot.md) |
 | 用例建设、隐私和数据治理 | [docs/case-governance.md](docs/case-governance.md) |
 | 专家参与机制 | [docs/expert-review.md](docs/expert-review.md) |
 | 质量评估及实验设计 | [eval/rubric.md](eval/rubric.md) |

@@ -4,6 +4,7 @@
 
 - `observations`：可从输入直接确认的事实。
 - `hypotheses`：合理但非唯一的解释。
+  - [研究 04](dev-inference.jsonl)用 B-039 至 B-050 六组原创合成对照检验推断范围（2026-12-29，v1，dev / draft）。编号衔接 [#6](https://github.com/lcysgsg/between/pull/6) 和 [#7](https://github.com/lcysgsg/between/pull/7)。[分卷试评](../eval/inference-04/README.md)同时检查多猜、漏读和应当保持的判断。
 - `must` / `avoid`：候选输出的评审判定点（草案）。
 - `acceptable_actions`：可接受的行动方向，不是唯一正确句子。
 - `contrast_group`：相同/相似措辞的对照组，在划分数据时整组保留。
